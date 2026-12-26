@@ -1,0 +1,11 @@
+{
+  "name": "mods-de-javi",
+  "owner": { "name": "Jabisito" },
+  "plugins": [
+    {
+      "name": "barra-master",
+      "source": "./barra-master",
+      "description": "Anillos de contexto y límites, estado de la caché y botón Master prompt encima del cuadro de texto."
+    }
+  ]
+}

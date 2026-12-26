@@ -1,0 +1,6 @@
+{
+  "name": "barra-master",
+  "version": "0.1.0",
+  "description": "Barra sobre el cuadro de texto: anillos de contexto y límites, estado de la caché y botón Master prompt.",
+  "types": "./types/index.d.ts"
+}
